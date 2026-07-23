@@ -1,6 +1,6 @@
 # eorexx
 
-<img src="resources/eorexx.svg" width="160"> An enhanced command-line runner for Open Object Rexx.
+<img src="resources/eorexx.svg" width="40"> An enhanced command-line runner for Open Object Rexx.
 
 ## Description
 
