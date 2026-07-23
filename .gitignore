@@ -1,0 +1,16 @@
+*.cetro
+
+# CMake compilation
+build/
+
+# In case "cmake ."
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+cmake_build_manifest.txt
+
+# Binary files
+*.out
+*.exe
+*.o
