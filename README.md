@@ -1,7 +1,7 @@
 # eorexx
 
 <p align="center">
-  <img src="resources/icon.svg" alt="eorexx logo" width="210">
+  <img src="resources/eorexx.svg" alt="eorexx logo" width="210">
 </p>
 
 An enhanced command-line runner for Open Object Rexx.
