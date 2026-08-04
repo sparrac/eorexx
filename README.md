@@ -1,6 +1,10 @@
 # eorexx
 
-<img src="resources/eorexx.svg" width="40"> An enhanced command-line runner for Open Object Rexx.
+<p align="center">
+  <img src="resources/logo.svg" alt="oorexx-gnuplot logo" width="420">
+</p>
+
+An enhanced command-line runner for Open Object Rexx.
 
 ## Description
 
