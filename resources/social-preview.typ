@@ -73,7 +73,7 @@
           #text(fill: rgb("#8892B0"), weight: "bold")[>]
           #text(fill: rgb("#64FFDA"))[ seq 10 ]
           #text(fill: rgb("#8892B0"))[|]
-          #text(fill: rgb("#2EBE4F"), weight: "bold")[ #text(fill: rgb("#D0D7DE"))[eo]rexx ]
+          #text(fill: rgb("#2EBE4F"), weight: "bold")[ eo#text(fill: rgb("#D0D7DE"))[rexx] ]
           #text(fill: rgb("#8892B0"))[--each]
           #text(fill: rgb("#FFC66D"))["say line \*\* 2"]
         ]
