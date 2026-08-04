@@ -1,7 +1,7 @@
 # eorexx
 
 <p align="center">
-  <img src="resources/logo.svg" alt="oorexx-gnuplot logo" width="420">
+  <img src="resources/icon.svg" alt="eorexx logo" width="210">
 </p>
 
 An enhanced command-line runner for Open Object Rexx.
